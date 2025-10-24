@@ -1,0 +1,30 @@
+.cta {
+  background-color: #3b3054;
+  color: white;
+  text-align: center;
+  padding: 60px 10%;
+  background-image: url("/images/bg-boost-desktop.svg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.cta-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.cta-btn {
+  background-color: #2acfcf;
+  color: white;
+  padding: 14px 40px;
+  border: none;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.cta-btn:hover {
+  background-color: #9be3e2;
+}
